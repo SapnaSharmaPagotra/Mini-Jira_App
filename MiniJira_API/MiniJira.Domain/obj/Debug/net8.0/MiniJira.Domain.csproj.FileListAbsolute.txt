@@ -1,0 +1,12 @@
+E:\ASP.NETCORE\MiniJira_API\MiniJira.Domain\bin\Debug\net8.0\MiniJira.Domain.deps.json
+E:\ASP.NETCORE\MiniJira_API\MiniJira.Domain\bin\Debug\net8.0\MiniJira.Domain.dll
+E:\ASP.NETCORE\MiniJira_API\MiniJira.Domain\bin\Debug\net8.0\MiniJira.Domain.pdb
+E:\ASP.NETCORE\MiniJira_API\MiniJira.Domain\obj\Debug\net8.0\MiniJira.Domain.csproj.AssemblyReference.cache
+E:\ASP.NETCORE\MiniJira_API\MiniJira.Domain\obj\Debug\net8.0\MiniJira.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\ASP.NETCORE\MiniJira_API\MiniJira.Domain\obj\Debug\net8.0\MiniJira.Domain.AssemblyInfoInputs.cache
+E:\ASP.NETCORE\MiniJira_API\MiniJira.Domain\obj\Debug\net8.0\MiniJira.Domain.AssemblyInfo.cs
+E:\ASP.NETCORE\MiniJira_API\MiniJira.Domain\obj\Debug\net8.0\MiniJira.Domain.csproj.CoreCompileInputs.cache
+E:\ASP.NETCORE\MiniJira_API\MiniJira.Domain\obj\Debug\net8.0\MiniJira.Domain.dll
+E:\ASP.NETCORE\MiniJira_API\MiniJira.Domain\obj\Debug\net8.0\refint\MiniJira.Domain.dll
+E:\ASP.NETCORE\MiniJira_API\MiniJira.Domain\obj\Debug\net8.0\MiniJira.Domain.pdb
+E:\ASP.NETCORE\MiniJira_API\MiniJira.Domain\obj\Debug\net8.0\ref\MiniJira.Domain.dll
